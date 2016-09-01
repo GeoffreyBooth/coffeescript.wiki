@@ -83,3 +83,5 @@ token's ``compileNode`` function.
 
 This part is a bit of magic for me still, as there function names and processes
 don't line up with my way of thinking it seems.
+
+In [this video](https://www.youtube.com/watch?v=DspYurD75Ns) Jeremy explains the concepts and the parts where 'cheating' happens. 
